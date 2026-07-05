@@ -145,15 +145,8 @@ Smart-Environmental-Security-System
 ```
 
 ---
-
+👉 **Wokwi Project** : https://wokwi.com/projects/468277906047676417
 ## 👨‍💻 Author
 
 **Yogesh Kumar**
 
-👉 **Wokwi Project** : https://wokwi.com/projects/468277906047676417
-
----
-
-## ⭐ If you like this project
-
-Please give this repository a ⭐ on GitHub.
